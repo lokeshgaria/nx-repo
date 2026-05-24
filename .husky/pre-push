@@ -1,0 +1,7 @@
+#!/usr/bin/env sh
+
+echo "🚀 Running pre-push checks..."
+
+npx nx affected --target=test --parallel=3
+
+echo "✅ Tests passed"
